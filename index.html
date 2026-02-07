@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Webpage</title>
+</head>
+<body>
+    <h1>Hello, SirDreyh's world!</h1>
+    <p>Welcome to my first website.</p>
+    <img src="image.jpg" alt="My Image">
+    <!-- Button added here -->
+    <button onclick="sayHello()">Click Me!</button>
+    <!-- About Me Section -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hi! I’m Dreyh, a beginner web developer learning HTML, CSS, and JavaScript. I love creating clean and interactive websites!</p>
+</section>
+<!-- Projects Section -->
+<section id="projects">
+    <h2>My Projects</h2>
+    <ul>
+        <li>Project 1: My First Website</li>
+        <li>Project 2: Interactive Button Demo</li>
+        <li>Project 3: Image Hover Effects</li>
+    </ul>
+</section>
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>If you want to get in touch, click the button below:</p>
+    <button onclick="alert('Thanks for reaching out! 😊')">Contact Me</button>
+</section>
+    <!-- javaScript to make button work -->
+     <script>
+        function sayHello() {
+            alert( "Hello, Sir Dreyh ");
+        }
+    </script>
+</body>
+</html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Webpage</title>
+
+    <style>
+        body {
+            background-color: #f0f8ff; /* light blue background */
+            font-family: Arial, sans-serif; /* nice readable font */
+            text-align: center; /* center all text */
+            padding-top: 50px; /* space from the top */
+        }
+        h1 {
+            color: #ff6347; /* tomato red */
+        }
+
+        p {
+            color: #333333; /* dark grey */
+            font-size: 18px;
+        }
+        img {
+            width: 60%;
+            max-width: 600px;
+            display: block;
+            margin: 20px auto;
+        }
+        img:hover {
+    transform: scale(1.05); /* makes it slightly bigger */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3); /* adds a soft shadow */
+    transition: all 0.3s ease; /* smooth animation */
+}
+#about {
+    background-color: #ffffff; /* white background for contrast */
+    color: #333333; /* dark text */
+    padding: 20px;
+    width: 80%;
+    max-width: 700px;
+    margin: 40px auto; /* center the section */
+    border-radius: 10px; /* rounded corners */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* soft shadow */
+}
+#about h2 {
+    color: #ff6347; /* heading color matches main style */
+}
+
+#about p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+#projects {
+    background-color: #f9f9f9; /* light gray background */
+    color: #333333;
+    padding: 20px;
+    width: 80%;
+    max-width: 700px;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+#projects h2 {
+    color: #ff6347;
+}
+#projects ul {
+    list-style-type: disc; /* makes bullet points */
+    padding-left: 20px;
+    text-align: left; /* aligns the list left */
+}
+#projects li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+#contact {
+    background-color: #ffffff;
+    color: #333333;
+    padding: 20px;
+    width: 80%;
+    max-width: 700px;
+    margin: 40px auto 60px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+#contact h2 {
+    color: #ff6347;
+}
+
+#contact p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+#contact button {
+    background-color: #28a745; /* green button */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#contact button:hover {
+    background-color: #218838; /* darker green on hover */
+}
+        button {
+    background-color: #ff6347; /* tomato red button */
+    color: white; /* text color */
+    border: none;
+    padding: 10px 20px; /* makes the button bigger */
+    font-size: 16px;
+    border-radius: 5px; /* rounded edges */
+    cursor: pointer; /* pointer on hover */
+}
+button:hover {
+    background-color: #ff4500; /* darker red when hovering */
+}
+    </style>
+</head>
